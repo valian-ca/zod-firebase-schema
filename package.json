@@ -38,7 +38,7 @@
     "@swc-node/register": "1.11.1",
     "@swc/core": "1.15.8",
     "@swc/helpers": "0.5.18",
-    "@tsconfig/node24": "24.0.3",
+    "@tsconfig/node26": "26.0.0",
     "@valian/eslint-config": "2.0.7",
     "@vitest/coverage-v8": "4.0.16",
     "eslint": "9.39.2",
